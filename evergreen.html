@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f3f4f5" />
+    <meta name="description" content="An iPhone workout planner whose memory, planning and calendar agents run on the phone." />
+    <link rel="canonical" href="https://tony-workbench.github.io/evergreen.html" />
+    <link rel="icon" href="/favicon.ico" />
+    <link rel="stylesheet" href="styles.css?v=20261216" />
+    <meta property="og:type" content="article" />
+    <meta property="og:url" content="https://tony-workbench.github.io/evergreen.html" />
+    <meta property="og:title" content="Evergreen — Yungang Hu" />
+    <meta property="og:description" content="An iPhone workout planner whose memory, planning and calendar agents run on the phone." />
+    <meta property="og:image" content="https://tony-workbench.github.io/assets/evergreen-today.jpg" />
+    <meta property="og:image:alt" content="Evergreen Today screen suggesting a 40-minute run on Wednesday morning, with Add to plan, Not now and Why, and a week strip with one planned run" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Evergreen — Yungang Hu" />
+    <meta name="twitter:description" content="An iPhone workout planner whose memory, planning and calendar agents run on the phone." />
+    <title>Evergreen — Yungang Hu</title>
+  </head>
+  <body class="briefPage">
+    <a class="skipLink" href="#main">Skip to content</a>
+
+    <nav class="briefNav briefShell" aria-label="Project navigation">
+      <a class="wordmark" href="index.html" aria-label="Tony Hu home">TONY HU</a>
+      <a href="index.html#work">← All projects</a>
+    </nav>
+
+    <main class="briefShell" id="main">
+      <header class="briefHeader">
+        <h1>Evergreen</h1>
+        <p class="briefLead">An iPhone workout planner whose memory, planning and calendar agents run on the phone, and code checks every plan before you see it.</p>
+        <p class="briefMeta">Started at the Personal Agents Hackathon in November 2026, where our team placed first in the Amplitude sponsor track. I kept building it on my own afterwards.</p>
+      </header>
+
+      <div class="briefHero">
+        <div class="phonePair"><figure class="evidenceFigure"><img src="assets/evergreen-today.jpg" alt="Evergreen Today screen suggesting a 40-minute run on Wednesday morning, with Add to plan, Not now and Why, and a week strip with one planned run" width="600" height="1226" /><figcaption>The Today screen: one suggestion, one button.</figcaption></figure></div>
+      </div>
+
+      <div class="briefColumns">
+        <div class="briefMain">
+          <section class="briefSection">
+            <h2>The problem</h2>
+            <p>Most workout apps hand you a fixed program. Real weeks have bad sleep, late meetings and missed days. The team wanted an app that plans training around the week a person actually has.</p>
+          </section>
+
+          <section class="briefSection">
+            <h2>My part on the team</h2>
+            <p>I wrote the memory agent: it turns a health snapshot into short facts, each a number with its time window and never advice, for the recommendation prompt. It was merged into the app that won the Amplitude track, and today it has more than 450 tests.</p>
+          </section>
+
+          <section class="briefSection">
+            <h2>What I built after the hackathon</h2>
+            <ol class="briefList"><li>Moved memory, recommendation and calendar agents onto the phone, so nothing runs on a server and the user brings their own Gemini key.</li><li>Let the model propose and code decide: every week passes rules for load, rest after poor sleep and the calendar, with one repair round before a rule-built week is used.</li><li>Made destructive memory actions ask first, after "wipe the day" produced a forget-everything card in testing.</li><li>Added earned screen time: workout minutes unlock chosen apps through Apple’s Screen Time APIs.</li></ol>
+          </section>
+
+          <section class="briefSection">
+            <h2>Results</h2>
+            <p>The evaluation uses sentences the prompts have never seen, with checks strict enough that a week falling back to defaults counts as a failure. Plans and other short steps run with model thinking turned off, so the wait stays short. More than 1,000 engine and contract tests pass, and defects found in independent reviews of the code, security and tests were fixed before release.</p>
+          </section>
+        </div>
+
+        <aside class="briefAside" aria-label="Project links">
+          <section>
+            <h2>Built with</h2>
+            <p>Swift and SwiftUI, JavaScriptCore, Gemini, HealthKit, Screen Time APIs (Family Controls, Managed Settings, Device Activity).</p>
+            <a class="briefLink" href="https://github.com/tony-workbench/Evergreen" target="_blank" rel="noreferrer">Code and README on GitHub</a>
+          </section>
+        </aside>
+      </div>
+
+      <footer class="briefFooter">
+        <a href="index.html#work">← Back to all projects</a>
+      </footer>
+    </main>
+  </body>
+</html>

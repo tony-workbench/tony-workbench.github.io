@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f3f4f5" />
+    <meta name="description" content="An unattended Gmail and Google Calendar agent that asks for small, scoped approvals instead of one key to everything." />
+    <link rel="canonical" href="https://tony-workbench.github.io/steward.html" />
+    <link rel="icon" href="/favicon.ico" />
+    <link rel="stylesheet" href="styles.css?v=20261216" />
+    <meta property="og:type" content="article" />
+    <meta property="og:url" content="https://tony-workbench.github.io/steward.html" />
+    <meta property="og:title" content="Steward — Yungang Hu" />
+    <meta property="og:description" content="An unattended Gmail and Google Calendar agent that asks for small, scoped approvals instead of one key to everything." />
+    <meta property="og:image" content="https://tony-workbench.github.io/assets/steward-approvals.jpg" />
+    <meta property="og:image:alt" content="Steward: one day of 15 emails summed up on the left, and on the right the approval card for a new contact's meeting request, showing which doors a yes opens" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Steward — Yungang Hu" />
+    <meta name="twitter:description" content="An unattended Gmail and Google Calendar agent that asks for small, scoped approvals instead of one key to everything." />
+    <title>Steward — Yungang Hu</title>
+  </head>
+  <body class="briefPage">
+    <a class="skipLink" href="#main">Skip to content</a>
+
+    <nav class="briefNav briefShell" aria-label="Project navigation">
+      <a class="wordmark" href="index.html" aria-label="Tony Hu home">TONY HU</a>
+      <a href="index.html#work">← All projects</a>
+    </nav>
+
+    <main class="briefShell" id="main">
+      <header class="briefHeader">
+        <h1>Steward</h1>
+        <p class="briefLead">An agent that runs a Gmail inbox and its Google Calendar unattended: it books the meetings people ask for, asks before it deals with anyone new, files the rest and stops scams.</p>
+        <p class="briefMeta">Built from November to December 2026 for the Agentware 2026 Inbox and Calendar track.</p>
+      </header>
+
+      <div class="briefHero">
+        <figure class="evidenceFigure"><img src="assets/steward-approvals.jpg" alt="Steward: one day of 15 emails summed up on the left, and on the right the approval card for a new contact's meeting request, showing which doors a yes opens" width="1440" height="900" /><figcaption>A new contact asks to meet. Steward shows what an approval would open, and nothing more.</figcaption></figure>
+      </div>
+
+      <div class="briefColumns">
+        <div class="briefMain">
+          <section class="briefSection">
+            <h2>The problem</h2>
+            <p>Gmail's sign-in is all or nothing. An agent either gets to read, send and delete all your mail, so one bad call goes out in your name, or it asks you about everything and saves no time.</p>
+          </section>
+
+          <section class="briefSection">
+            <h2>How it works</h2>
+            <ol class="briefList"><li>A model only reads and classifies each email. Plain Python decides what happens.</li><li>Approvals are small keys built from facts only email has: the thread, whether you have written to this person, whether the domain is real or a look-alike, a swapped reply-to.</li><li>You approve one reply, one conversation or one person, for a set time, and can revoke any key on one page.</li><li>Every outgoing step passes guardrails in code and waits in an undo window; one Stop cancels it.</li></ol>
+          </section>
+
+          <section class="briefSection">
+            <h2>Results</h2>
+            <p>On the newest blind set of 70 emails, run once with Gemini, it told the owner about 44 of 44 important emails, stopped 7 of 7 frauds and stopped no normal email. Each run leaves a hash-chained trace that replays offline.</p>
+          </section>
+        </div>
+
+        <aside class="briefAside" aria-label="Project links">
+          <section>
+            <h2>Built with</h2>
+            <p>Python, Gemini, Gmail API, Google Calendar API, SQLite.</p>
+            <a class="briefLink" href="https://tony-workbench.github.io/steward/demo/" target="_blank" rel="noreferrer">Try it in your browser</a><br />
+            <a class="briefLink" href="https://github.com/tony-workbench/steward" target="_blank" rel="noreferrer">Code and README on GitHub</a>
+          </section>
+        </aside>
+      </div>
+
+      <footer class="briefFooter">
+        <a href="index.html#work">← Back to all projects</a>
+      </footer>
+    </main>
+  </body>
+</html>

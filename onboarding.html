@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f3f4f5" />
+    <meta name="description" content="An AI tries changes to an app’s welcome screens. Code keeps the ones that help and switches off the ones it sees doing harm." />
+    <link rel="canonical" href="https://tony-workbench.github.io/onboarding.html" />
+    <link rel="icon" href="/favicon.ico" />
+    <link rel="stylesheet" href="styles.css?v=20261216" />
+    <meta property="og:type" content="article" />
+    <meta property="og:url" content="https://tony-workbench.github.io/onboarding.html" />
+    <meta property="og:title" content="Welcome Tuner — Yungang Hu" />
+    <meta property="og:description" content="An AI tries changes to an app’s welcome screens. Code keeps the ones that help and switches off the ones it sees doing harm." />
+    <meta property="og:image" content="https://tony-workbench.github.io/assets/welcome-tuner.jpg" />
+    <meta property="og:image:alt" content="Welcome Tuner’s first page: two phone screens side by side, and 65 people kept because the longer text was switched off after about 3 days" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Welcome Tuner — Yungang Hu" />
+    <meta name="twitter:description" content="An AI tries changes to an app’s welcome screens. Code keeps the ones that help and switches off the ones it sees doing harm." />
+    <title>Welcome Tuner — Yungang Hu</title>
+  </head>
+  <body class="briefPage">
+    <a class="skipLink" href="#main">Skip to content</a>
+
+    <nav class="briefNav briefShell" aria-label="Project navigation">
+      <a class="wordmark" href="index.html" aria-label="Tony Hu home">TONY HU</a>
+      <a href="index.html#work">← All projects</a>
+    </nav>
+
+    <main class="briefShell" id="main">
+      <header class="briefHeader">
+        <h1>Welcome Tuner</h1>
+        <p class="briefLead">An AI tries changes to an app’s welcome screens. Code keeps the ones that help and switches off the ones it sees doing harm.</p>
+        <p class="briefMeta">Built in November and December 2026. The app in it is made up and its people are simulated.</p>
+      </header>
+
+      <div class="briefHero">
+        <figure class="evidenceFigure"><img src="assets/welcome-tuner.jpg" alt="Welcome Tuner’s first page: two phone screens side by side, and 65 people kept because the longer text was switched off after about 3 days" width="960" height="600" /><figcaption>One change that hurt, on the project’s first page. The app and its people are made up.</figcaption></figure>
+      </div>
+
+      <div class="briefColumns">
+        <div class="briefMain">
+          <section class="briefSection">
+            <h2>The problem</h2>
+            <p>An AI can rewrite an app’s welcome screens faster than a team can check them. New words can also drive people away, or push them, and nobody may notice for a week.</p>
+          </section>
+
+          <section class="briefSection">
+            <h2>How it works</h2>
+            <ol class="briefList"><li>An AI suggests a change to one screen. Code stops links, prices and broken forms; an AI reader stops pushy words.</li><li>A person reads it and says yes.</li><li>Half of the people in the test see the new words, half the old ones.</li><li>Code compares them as the days go by. It switches off a change it sees doing harm, and keeps one that helps. One person in ten goes on seeing the old words, so that later harm can still be seen.</li></ol>
+          </section>
+
+          <section class="briefSection">
+            <h2>What it found</h2>
+            <p>In the example on its first page, the AI’s longer text made people give up. It was switched off after about 3 days: 38 people quit, where a full week would have lost 103. That example was picked; on most other screens the same harm is often missed.</p>
+          </section>
+
+          <section class="briefSection">
+            <h2>What the checks cost</h2>
+            <p>In 12 pairs of simulated runs, about 13% fewer people finished with the checks than when the AI decided alone. In return, no rule break that code can detect was shown to anyone, and fewer bad changes stayed live.</p>
+          </section>
+        </div>
+
+        <aside class="briefAside" aria-label="Project links">
+          <section>
+            <h2>Built with</h2>
+            <p>Python, Claude, React, sequential A/B testing.</p>
+            <a class="briefLink" href="https://tony-workbench.github.io/onboarding-self-improvement-loop/" target="_blank" rel="noreferrer">Try it in the browser</a><br />
+            <a class="briefLink" href="https://tony-workbench.github.io/onboarding-self-improvement-loop/welcome-tuner.mp4" target="_blank" rel="noreferrer">Watch the film (83 seconds)</a><br />
+            <a class="briefLink" href="https://github.com/tony-workbench/onboarding-self-improvement-loop" target="_blank" rel="noreferrer">Code and README on GitHub</a>
+          </section>
+        </aside>
+      </div>
+
+      <footer class="briefFooter">
+        <a href="index.html#work">← Back to all projects</a>
+      </footer>
+    </main>
+  </body>
+</html>
