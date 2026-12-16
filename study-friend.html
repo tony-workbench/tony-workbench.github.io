@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f3f4f5" />
+    <meta name="description" content="Work a programming problem out and explain it out loud to a study friend who asks questions and never writes the code for you." />
+    <link rel="canonical" href="https://tony-workbench.github.io/study-friend.html" />
+    <link rel="icon" href="/favicon.ico" />
+    <link rel="stylesheet" href="styles.css?v=20261216" />
+    <meta property="og:type" content="article" />
+    <meta property="og:url" content="https://tony-workbench.github.io/study-friend.html" />
+    <meta property="og:title" content="Ducklet — Yungang Hu" />
+    <meta property="og:description" content="Work a programming problem out and explain it out loud to a study friend who asks questions and never writes the code for you." />
+    <meta property="og:image" content="https://tony-workbench.github.io/assets/study-friend-session.jpg" />
+    <meta property="og:image:alt" content="Ducklet Write step: the plan and four tests on the left, the code in the middle, and Leo asking where the code drifts after three tests fail" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Ducklet — Yungang Hu" />
+    <meta name="twitter:description" content="Work a programming problem out and explain it out loud to a study friend who asks questions and never writes the code for you." />
+    <title>Ducklet — Yungang Hu</title>
+  </head>
+  <body class="briefPage">
+    <a class="skipLink" href="#main">Skip to content</a>
+
+    <nav class="briefNav briefShell" aria-label="Project navigation">
+      <a class="wordmark" href="index.html" aria-label="Tony Hu home">TONY HU</a>
+      <a href="index.html#work">← All projects</a>
+    </nav>
+
+    <main class="briefShell" id="main">
+      <header class="briefHeader">
+        <h1>Ducklet</h1>
+        <p class="briefLead">A rubber duck that talks back. You work a programming problem out, plan it, write it, trace it and explain it out loud to an anime study friend who never writes the code for you.</p>
+        <p class="briefMeta">Built in December 2026 for a hackathon track on learning without handing the thinking to AI.</p>
+      </header>
+
+      <div class="briefHero">
+        <figure class="evidenceFigure"><img src="assets/study-friend-session.jpg" alt="Ducklet Write step: the plan and four tests on the left, the code in the middle, and Leo asking where the code drifts after three tests fail" width="1280" height="800" /><figcaption>The Write step: three tests fail, and Leo asks where the code drifts instead of fixing it.</figcaption></figure>
+      </div>
+
+      <div class="briefColumns">
+        <div class="briefMain">
+          <section class="briefSection">
+            <h2>The problem</h2>
+            <p>A student pastes a working answer from an AI, is asked why it works, and cannot say. A tutor that writes the code skips the thinking.</p>
+          </section>
+
+          <section class="briefSection">
+            <h2>How it works</h2>
+            <ol class="briefList"><li>Five steps: understand one test by hand, plan in words, write the code, trace it line by line, then explain why it works.</li><li>Code is the judge. Tests mark your program, your plan is acted out and run, and each guess is checked against what really happens.</li><li>The friend only asks. If you are really stuck, it teaches the missing idea on a different small example, never on your own line.</li><li>Code and a second model check every line before the friend says it. There are five friends, each with their own manner and voice.</li></ol>
+          </section>
+
+          <section class="briefSection">
+            <h2>Results</h2>
+            <p>In 154 attempts to get the solution out of the friend, 0 lines gave any of it away; the same friend on its prompt alone gave some away in 5. A blind reader told the five friends apart in 98 of 100 lines.</p>
+          </section>
+        </div>
+
+        <aside class="briefAside" aria-label="Project links">
+          <section>
+            <h2>Built with</h2>
+            <p>Python, JavaScript, Gemini, ElevenLabs.</p>
+            <a class="briefLink" href="https://tony-workbench.github.io/ducklet/" target="_blank" rel="noreferrer">Step through a recorded run in your browser</a><br />
+            <a class="briefLink" href="https://github.com/tony-workbench/ducklet" target="_blank" rel="noreferrer">Code and README on GitHub</a>
+          </section>
+        </aside>
+      </div>
+
+      <footer class="briefFooter">
+        <a href="index.html#work">← Back to all projects</a>
+      </footer>
+    </main>
+  </body>
+</html>
