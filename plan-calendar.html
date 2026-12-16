@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f3f4f5" />
+    <meta name="description" content="A calendar assistant that turns one sentence into a schedule and saves only after you confirm." />
+    <link rel="canonical" href="https://tony-workbench.github.io/plan-calendar.html" />
+    <link rel="icon" href="/favicon.ico" />
+    <link rel="stylesheet" href="styles.css?v=20261216" />
+    <meta property="og:type" content="article" />
+    <meta property="og:url" content="https://tony-workbench.github.io/plan-calendar.html" />
+    <meta property="og:title" content="Plan Calendar — Yungang Hu" />
+    <meta property="og:description" content="A calendar assistant that turns one sentence into a schedule and saves only after you confirm." />
+    <meta property="og:image" content="https://tony-workbench.github.io/assets/plan-calendar-lease.jpg" />
+    <meta property="og:image:alt" content="Plan Calendar week view after asking for writing and reading time, showing a plan card with two proposed blocks and an Add all 2 button" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Plan Calendar — Yungang Hu" />
+    <meta name="twitter:description" content="A calendar assistant that turns one sentence into a schedule and saves only after you confirm." />
+    <title>Plan Calendar — Yungang Hu</title>
+  </head>
+  <body class="briefPage">
+    <a class="skipLink" href="#main">Skip to content</a>
+
+    <nav class="briefNav briefShell" aria-label="Project navigation">
+      <a class="wordmark" href="index.html" aria-label="Tony Hu home">TONY HU</a>
+      <a href="index.html#work">← All projects</a>
+    </nav>
+
+    <main class="briefShell" id="main">
+      <header class="briefHeader">
+        <h1>Plan Calendar</h1>
+        <p class="briefLead">A calendar assistant that turns one sentence into a schedule around your existing events, and adds nothing until you confirm.</p>
+        <p class="briefMeta">Built in November 2026 as a proposal for the Ask feature in Furever Dock.</p>
+      </header>
+
+      <div class="briefHero">
+        <figure class="evidenceFigure"><img src="assets/plan-calendar-lease.jpg" alt="Plan Calendar week view after asking for writing and reading time, showing a plan card with two proposed blocks and an Add all 2 button" width="1440" height="900" /><figcaption>After one sentence: two proposed blocks drawn dashed in the week, and nothing saved until you tap Add.</figcaption></figure>
+      </div>
+
+      <div class="briefColumns">
+        <div class="briefMain">
+          <section class="briefSection">
+            <h2>The problem</h2>
+            <p>People describe plans the way they talk: “My landlord needs the signed lease back by the 20th.” The assistant has to find the deadline, plan steps before it, avoid fixed events and never touch the real calendar without permission.</p>
+          </section>
+
+          <section class="briefSection">
+            <h2>How it works</h2>
+            <ol class="briefList"><li>The model only reads the request.</li><li>Plain code finds the time: no clash with your events, steps in order before the due time, and 15 free minutes around events and at meals when there is room.</li><li>When one item moves, it asks one question about the items that belong with it.</li><li>The preview shows new blocks with a dashed outline; nothing is saved until you add them, and undo is always there.</li></ol>
+          </section>
+
+          <section class="briefSection">
+            <h2>Why code makes the plan</h2>
+            <p>I compared several ways to plan on the same kinds of request. A model answering alone moved unrelated items in 27% of the cases where one item affects others, and an agent loop took about 37 seconds per request. Letting the model read and code plan was the most accurate.</p>
+          </section>
+
+          <section class="briefSection">
+            <h2>Results</h2>
+            <p>On 240 test requests with wording kept out of tuning, it handled all 240; the model alone handled 164. A test also plans 300 random weeks in three time zones and finds no overlap and no missed deadline.</p>
+          </section>
+        </div>
+
+        <aside class="briefAside" aria-label="Project links">
+          <section>
+            <h2>Built with</h2>
+            <p>JavaScript and Node.js, Gemini.</p>
+            <a class="briefLink" href="https://github.com/tony-workbench/plan-calendar" target="_blank" rel="noreferrer">Code and README on GitHub</a>
+          </section>
+        </aside>
+      </div>
+
+      <footer class="briefFooter">
+        <a href="index.html#work">← Back to all projects</a>
+      </footer>
+    </main>
+  </body>
+</html>
